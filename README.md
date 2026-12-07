@@ -1,6 +1,6 @@
 # Mini Task Manager with LangGraph
 
-A small Python project that uses a LangGraph workflow to add, list, and complete tasks from the terminal. It needs no API keys or external services.
+A Python project that uses a LangGraph workflow to add, list, and complete tasks from the terminal. It needs no API keys or external services.
 
 ## Requirements
 
